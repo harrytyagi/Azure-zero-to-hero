@@ -1,4 +1,5 @@
 # Azure Zero to Hero Course
+Youtube Playlist: Azure Zero to Hero :https://youtube.com/playlist?list=PLdpzxOOAlwvIcxgCUyBHVOcWs0Krjx9xR&si=-4_lFYKBHqsPdBv9
 
 ![Add a heading(13)](https://github.com/iam-veeramalla/Azure-zero-to-hero/assets/43399466/c64cb363-661d-4411-8a30-9cb55255ba30)
 
